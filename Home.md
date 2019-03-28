@@ -1,1 +1,1 @@
-Welcome to the Algorithm wiki!
+[테스트 링크](localhost:8080)
