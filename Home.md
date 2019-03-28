@@ -1,1 +1,1 @@
-[테스트 링크](localhost:8080)
+[테스트 링크](https://github.com/ItChoi/Algorithm/wiki/Home/_edit)
